@@ -1,27 +1,29 @@
 {
     "packages": [
         {
-            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "$schema": "https://go.kicad.org/pcm/schemas/v2",
             "name": "KiCad JLCPCB Importer",
-            "description": "Search LCSC/JLCPCB parts and import to KiCad",
-            "description_full": "Search the LCSC/JLCPCB catalog, assign LCSC numbers, and import symbols, footprints, and 3D models via easyeda2kicad. Supports project/system library locations and automatic table updates.",
+            "description": "Search LCSC/JLCPCB parts and import via the built-in EasyEDA Pro backend",
+            "description_full": "Linux, macOS, and Windows IPC API plugin for searching the LCSC/JLCPCB catalog and importing symbols, footprints, and 3D models. Requires KiCad 10 or newer.\n\n\ud83c\uddfa\ud83c\udde6 We condemn Russia\u2019s invasion of Ukraine. You can support Ukraine through UNITED24.\n\nUse is prohibited in Russia, Belarus, North Korea and Iran.",
             "identifier": "com.github.nikolaymurha.kicad-jlcpcb-importer",
             "type": "plugin",
             "author": {
-                "name": "Nikolay Murha",
+                "name": "NikolayMurha",
                 "contact": {
                     "github": "NikolayMurha"
                 }
             },
             "maintainer": {
-                "name": "Nikolay Murha",
+                "name": "NikolayMurha",
                 "contact": {
                     "github": "NikolayMurha"
                 }
             },
-            "license": "WTFPL",
+            "license": "Territorial Use License 1.0",
             "resources": {
-                "homepage": "https://github.com/NikolayMurha/kicad-jlcpcb-importer"
+                "homepage": "https://github.com/NikolayMurha/kicad-jlcpcb-importer",
+                "license": "https://github.com/NikolayMurha/kicad-jlcpcb-importer/blob/main/LICENCE.md",
+                "UNITED24": "https://u24.gov.ua/donate/"
             },
             "versions": [
                 {
@@ -135,6 +137,25 @@
                     "download_size": 6328774,
                     "download_url": "https://github.com/NikolayMurha/kicad-jlcpcb-importer/releases/download/2026.12.19/KiCAD-PCM-2026.12.19.zip",
                     "install_size": 7649277,
+                    "runtime": "ipc",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "keep_on_update": [
+                        "^jlcpcb/.*",
+                        "^cache/.*"
+                    ]
+                },
+                {
+                    "version": "2026.12.20",
+                    "status": "testing",
+                    "kicad_version": "10.0",
+                    "download_sha256": "ef85bfc57a7326ee7c360bd7d4e55fe686fb95d0925bf6a095bb0e084c40f274",
+                    "download_size": 6331475,
+                    "download_url": "https://github.com/NikolayMurha/kicad-jlcpcb-importer/releases/download/2026.12.20/KiCAD-PCM-2026.12.20.zip",
+                    "install_size": 7654463,
                     "runtime": "ipc",
                     "platforms": [
                         "linux",

@@ -1,5 +1,5 @@
 {
-    "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
+    "$schema": "https://go.kicad.org/pcm/schemas/v2#/definitions/Repository",
     "maintainer": {
         "contact": {
             "github": "NikolayMurha"
@@ -8,9 +8,9 @@
     },
     "name": "NikolayMurha KiCad repository",
     "packages": {
-        "sha256": "cf4ece867c8deacf7a7911d699d0ea0bb7bb66cea52bc1b12a59a43bb4a9324b",
-        "update_time_utc": "2026-12-17 14:04:38",
-        "update_timestamp": 1797516278,
+        "sha256": "8eb199d58a3dd0c1ba55c3705077f666de9d350bec4023258ab9bffd8edc6f8f",
+        "update_time_utc": "2026-12-17 14:37:56",
+        "update_timestamp": 1797518276,
         "url": "https://raw.githubusercontent.com/NikolayMurha/kicad-repository/main/packages.json"
     },
     "resources": {
@@ -18,5 +18,6 @@
         "update_time_utc": "2026-12-17 14:04:38",
         "update_timestamp": 1797516278,
         "url": "https://raw.githubusercontent.com/NikolayMurha/kicad-repository/main/resources.zip"
-    }
+    },
+    "schema_version": 2
 }
