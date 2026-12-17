@@ -8,9 +8,9 @@
     },
     "name": "NikolayMurha KiCad repository",
     "packages": {
-        "sha256": "8eb199d58a3dd0c1ba55c3705077f666de9d350bec4023258ab9bffd8edc6f8f",
-        "update_time_utc": "2026-12-17 14:37:56",
-        "update_timestamp": 1797518276,
+        "sha256": "fd27020ec10542ea59da296905aa4324af0e0a7f9d37e787d19d68f657f446cb",
+        "update_time_utc": "2026-12-17 14:39:14",
+        "update_timestamp": 1797518354,
         "url": "https://raw.githubusercontent.com/NikolayMurha/kicad-repository/main/packages.json"
     },
     "resources": {
