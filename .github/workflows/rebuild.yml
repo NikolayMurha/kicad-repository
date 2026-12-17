@@ -26,7 +26,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # A queued dispatch may predate the previous rebuild's commit.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Regenerate the package index
         env:
           VERSION: ${{ inputs.VERSION }}
