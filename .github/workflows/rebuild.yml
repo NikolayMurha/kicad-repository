@@ -17,17 +17,28 @@ on:
       INSTALL_SIZE:
         description: 'Size of the extracted zip file'
         required: true
+concurrency:
+  group: pcm-rebuild
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - name: Regenerate josn files
-        run: python generate.py ${{ github.event.inputs.VERSION }} ${{ github.event.inputs.DOWNLOAD_SHA256 }} ${{ github.event.inputs.DOWNLOAD_SIZE }} ${{ github.event.inputs.DOWNLOAD_URL }} ${{ github.event.inputs.INSTALL_SIZE }}
+      - uses: actions/checkout@v4
+      - name: Regenerate the package index
+        env:
+          VERSION: ${{ inputs.VERSION }}
+          SHA: ${{ inputs.DOWNLOAD_SHA256 }}
+          SIZE: ${{ inputs.DOWNLOAD_SIZE }}
+          URL: ${{ inputs.DOWNLOAD_URL }}
+          INSTALLED: ${{ inputs.INSTALL_SIZE }}
+        run: python3 generate.py "$VERSION" "$SHA" "$SIZE" "$URL" "$INSTALLED"
       - name: Commit changes
         uses: EndBug/add-and-commit@v9
         with:
           author_name: GitHub Actions
           author_email: actions@github.com
           message: 'Update Addon repository after new release'
-          add: '*.json'
+          add: '["packages.json", "repository.json", "resources.zip"]'
