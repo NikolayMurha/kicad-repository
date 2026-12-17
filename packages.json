@@ -126,6 +126,25 @@
                         "^jlcpcb/.*",
                         "^cache/.*"
                     ]
+                },
+                {
+                    "version": "2026.12.19",
+                    "status": "testing",
+                    "kicad_version": "10.0",
+                    "download_sha256": "78dc959fedc746b6047579cae3286852f26a784e7458678b522e2ecbb76e665a",
+                    "download_size": 6328774,
+                    "download_url": "https://github.com/NikolayMurha/kicad-jlcpcb-importer/releases/download/2026.12.19/KiCAD-PCM-2026.12.19.zip",
+                    "install_size": 7649277,
+                    "runtime": "ipc",
+                    "platforms": [
+                        "linux",
+                        "macos",
+                        "windows"
+                    ],
+                    "keep_on_update": [
+                        "^jlcpcb/.*",
+                        "^cache/.*"
+                    ]
                 }
             ]
         }
