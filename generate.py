@@ -30,6 +30,15 @@ with open("packages.json", "r+") as f:
         data["packages"][0]["versions"][index] = info
     else:
         data["packages"][0]["versions"].append(info)
+    # 2026.08.19 was the first release using KiCad's out-of-process IPC API.
+    for entry in data["packages"][0]["versions"]:
+        if entry["version"] >= "2026.08.19":
+            entry.update(
+                runtime="ipc",
+                kicad_version="10.0",
+                platforms=["linux", "macos", "windows"],
+                keep_on_update=["^jlcpcb/.*", "^cache/.*"],
+            )
     f.seek(0)
     json.dump(data, f, indent=4)
     f.truncate()
